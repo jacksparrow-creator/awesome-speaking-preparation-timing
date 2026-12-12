@@ -49,6 +49,7 @@ Scripted delivery tools that help you maintain pace while reading.
 * [Virtual Teleprompter](https://virtualteleprompter.com) - Windows/Mac teleprompter with integrated timer and word counter. Features transparency control and multi-window support. **Paid**
 * [Teleprompter Pro](https://apps.apple.com/us/app/teleprompter-pro-recording/id1455073216) - iOS/Mac teleprompter with timer feature, adjustable speed, and mirror mode. **Freemium**
 * [VTP Apps Virtual Teleprompter](https://www.vtpapps.com/virtual-teleprompter) - Windows/Mac teleprompter with countdown timer, bookmarking, and multi-platform support. **Paid**
+* [YapCam](https://yapcam.cc/teleprompter) - Web and iPhone teleprompter that scrolls with your voice and waits when you pause, or at a fixed words-per-minute pace; the web version needs no account and records webcam takes. **Freemium**
 
 ---
 
